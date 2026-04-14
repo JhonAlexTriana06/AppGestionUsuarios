@@ -1,0 +1,8 @@
+com\adso45\appgestionusuarios\AppGestionUsuarios.class
+com\adso45\controladores\ControlVistas.class
+com\adso45\vistas\FormularioPersona.class
+com\adso45\modelos\Persona.class
+com\adso45\vistas\MenuPrincipal.class
+com\adso45\controladores\ControlPersonas.class
+com\adso45\persistencia\GestorBD.class
+com\adso45\persistencia\PersonaBD.class
